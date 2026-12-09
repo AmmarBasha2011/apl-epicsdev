@@ -1,20 +1,20 @@
 {
-  "name": "epicsdev",
-  "package": "epicsdev",
-  "version": "1.0.0",
-  "title": "مكتبة epicsdev — مكتبة epicsdev للغة APL للغة APL",
-  "description": "مكتبة epicsdev للغة APL. كلمات عربية للغة APL تلف حزمة epicsdev.",
-  "entry": "epicsdev_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "epicsdev"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "epicsdev"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-epicsdev"
+ "name": "epicsdev",
+ "package": "epicsdev",
+ "version": "1.0.0",
+ "title": "مكتبة epicsdev للغة APL",
+ "description": "مكتبة epicsdev للغة APL. كلمات عربية للغة APL تلف حزمة epicsdev.",
+ "entry": "epicsdev_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "epicsdev"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "epicsdev"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-epicsdev"
 }
